@@ -32,6 +32,12 @@
 
 ---
 
+## Wapliss for DeepSeek Harness | Wapliss para DeepSeek Harness
+
+**English:** Connect WhatsApp to DeepSeek Harness (`dsh`) with the Wapliss MCP server. Use a Wapliss API key to let your DeepSeek agent read and summarize chats or send messages with your confirmation. This package is for DeepSeek Harness, not the DeepSeek chat app. [Create a free Wapliss account](https://wapliss.com/?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-deepseek) and follow the [DeepSeek setup guide](https://wapliss.com/en/deepseek).
+
+**Español:** Conecta WhatsApp con DeepSeek Harness (`dsh`) mediante el servidor MCP de Wapliss. Configura una clave API de Wapliss para que tu agente de DeepSeek consulte y resuma chats o envíe mensajes con tu confirmación. Este paquete es para DeepSeek Harness, no para la aplicación de chat DeepSeek. [Crea una cuenta gratuita](https://wapliss.com/?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-deepseek) y sigue la [guía de configuración para DeepSeek](https://wapliss.com/en/deepseek).
+
 ## What is Wapliss?
 
 [Wapliss](https://wapliss.com/), by [NetDigitalTech LLC](https://netdigitaltech.com/), is a WhatsApp gateway for AI assistants. You
